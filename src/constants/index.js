@@ -144,12 +144,38 @@ const technologies = [
 ];
 
 const experiences = [
+<<<<<<< HEAD
+=======
+   {
+   
+  title: "Data Analyst & IT Support Specialist",
+  company_name: "Jomo Kenyatta University of Agriculture and Technology",
+  icon: tekisky,
+  iconBg: "#383E56",
+  date: "January 2026- Present",
+  points: [
+    "Analyzed and interpreted institutional datasets (student records, performance metrics, system logs), generating insights that improved departmental reporting efficiency by 35%.",
+    "Designed interactive dashboards and automated reporting workflows, reducing manual report preparation time by 40% and improving decision-making turnaround.",
+    "Resolved 20+ technical support requests weekly, decreasing average system downtime by 30% and enhancing staff productivity.",
+    "Installed and configured secure LAN/WAN infrastructure, improving network stability and reducing connectivity-related disruptions by 25%.",
+    "Identified and mitigated cybersecurity vulnerabilities through regular audits and monitoring, reducing security incidents by 45%.",
+    "Implemented patch management and system update schedules, achieving 98% compliance with institutional ICT policies.",
+    "Administered 200+ user accounts and role-based access controls, strengthening data protection and minimizing unauthorized access risks.",
+    "Conducted cybersecurity awareness training for staff, increasing compliance with safe technology practices and reducing phishing-related incidents."
+      ],
+    },
+  
+>>>>>>> 27c534b (chore: initialize repository)
   {
     title: "Network Administrator & Cyber Analyst",
     company_name: "Kenya Literature Bureau",
     icon: tekisky,
     iconBg: "#383E56",
+<<<<<<< HEAD
     date: "April 2025 - Present",
+=======
+    date: "April 2025 - Deecember 2025",
+>>>>>>> 27c534b (chore: initialize repository)
     points: [
       "Resolved daily technical issues, improving departmental productivity and reducing downtime.",
       "Installed and managed secure network infrastructure, ensuring consistent connectivity and operational efficiency.",
@@ -191,33 +217,29 @@ const experiences = [
 
 const testimonials = [
   {
-    testimonial:
-      "Kelvin's expertise in network administration and cybersecurity has significantly improved our system security and reduced technical issues across the organization.",
-    name: "John Kamau",
-    designation: "IT Manager",
-    company: "Kenya Literature Bureau",
-    image: firstTestimonial,
+    title: "Data Analyst & IT Support Specialist",
+    company_name: "Jomo Kenyatta University of Agriculture and Technology",
+    icon: tekisky,
+    iconBg: "#383E56",
+    date: "January 2026 - Present",
+    points: [
+      "Analyzed and interpreted institutional datasets (student records, performance metrics, system logs), generating insights that improved departmental reporting efficiency by 35%.",
+      "Designed interactive dashboards and automated reporting workflows, reducing manual report preparation time by 40% and improving decision-making turnaround.",
+      "Resolved 20+ technical support requests weekly, decreasing average system downtime by 30% and enhancing staff productivity.",
+      "Installed and configured secure LAN/WAN infrastructure, improving network stability and reducing connectivity-related disruptions by 25%.",
+      "Identified and mitigated cybersecurity vulnerabilities through regular audits and monitoring, reducing security incidents by 45%.",
+      "Implemented patch management and system update schedules, achieving 98% compliance with institutional ICT policies.",
+      "Administered 200+ user accounts and role-based access controls, strengthening data protection and minimizing unauthorized access risks.",
+      "Conducted cybersecurity awareness training for staff, increasing compliance with safe technology practices and reducing phishing-related incidents.",
+    ],
   },
+
   {
-    testimonial:
-      "Kelvin's technical support skills and attention to detail have made our IT operations much more efficient and secure.",
-    name: "Sarah Mwangi",
-    designation: "Systems Administrator",
-    company: "Nyandarua County Government",
-    image: secondTestimonial,
-  },
-  {
-    testimonial:
-      "Kelvin's cybersecurity knowledge and proactive approach to threat detection have strengthened our digital infrastructure significantly.",
-    name: "David Ochieng",
-    designation: "Network Security Specialist",
-    company: "Government ICT Department",
-    image: thirdTestimonial,
   },
 ];
 
 const projects = [
-  {
+    date: "April 2025 - Present",
     name: "Network Security Monitoring System",
     description:
       "Developed a comprehensive network monitoring system using Python and SQL to detect and mitigate cybersecurity threats in real-time, improving system resilience and reducing vulnerabilities.",
